@@ -39,15 +39,18 @@ if passage:
     reference = passage.get("reference") or passage_id
     if used_abbr != BIBLES[0][1]:
         text += f" ({used_abbr})"
+    # стих в заголовке, потому что Smart Launcher показывает в карточке только заголовок
+    title = f"{text} — {reference}"
 else:
     text = "Текст этого стиха не удалось получить. Откройте стих по ссылке."
     reference = passage_id
+    title = f"Стих дня: {reference}"
 
 link = f"https://www.bible.com/bible/{used_id}/{passage_id.split('-')[0]}.{used_abbr}"
 
 item = {
     "guid": now.strftime("%Y-%m-%d"),
-    "title": f"Стих дня: {reference}",
+    "title": title,
     "text": text,
     "link": link,
     "date": format_datetime(now),
