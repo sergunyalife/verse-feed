@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+ <channel>
+  <title>Стих дня</title>
+  <link>https://www.bible.com/verse-of-the-day</link>
+  <description>Стих дня, Новый русский перевод (YouVersion)</description>
+  <language>ru</language>
+  <item>
+   <title>Стих дня: Псалтирь 33:5</title>
+   <link>https://www.bible.com/bible/143/PSA.33.5.NRT</link>
+   <guid isPermaLink="false">2026-11-30</guid>
+   <pubDate>Mon, 30 Nov 2026 02:30:11 +0000</pubDate>
+   <description>Я искал Господа, и Он мне ответил и от всех моих страхов меня избавил.</description>
+  </item>
+ </channel>
+</rss>
